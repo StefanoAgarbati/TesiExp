@@ -1,0 +1,15 @@
+{
+    "python.analysis.extraPaths": [
+        "./src",
+        "./src",
+        "./src",
+        "./src/application",
+        "./src/application",
+        "./src",
+        "./src",
+        "./src",
+        "./src",
+        "./src",
+        "./src"
+    ]
+}

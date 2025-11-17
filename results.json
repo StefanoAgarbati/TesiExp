@@ -1,0 +1,10 @@
+{
+    "results": [
+        {
+            "model": "mobilenetv3_large_base",
+            "size": 22138033,
+            "inference_time": 0.02985977437347174,
+            "accuracy": 0.7531400322914124
+        }
+    ]
+}

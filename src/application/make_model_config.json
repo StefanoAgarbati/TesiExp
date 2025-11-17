@@ -1,0 +1,12 @@
+{
+    "model" : "mobilenetv3_large",
+    "pathname" : "mobilenetv3_large_base.pth",
+    "weights_type" : "MobileNetV3_Large_Imagenet_V2",
+    "platform" : "pytorch",
+    "model_name": "mobilenetv3_large_base",
+    "results_type" : "json",
+    "batch_size": 64,
+    "input_shape": [3, 224, 224],
+    "dataset_name" : "imagenet1k",
+    "dataset_path" : "imagenetval"
+}
